@@ -1,0 +1,20 @@
+# Downloaded media engine binaries (installed via `npm run setup`)
+server/bin/*.exe
+server/bin/*.zip
+server/bin/*.dll
+
+# Local runtime state & personal settings
+server/config.json
+server/history.json
+
+# Personal notes & OS artifacts
+context.md
+*.lnk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node / Editor
+node_modules/
+*.log
+.vscode/

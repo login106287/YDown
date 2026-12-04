@@ -1,0 +1,11 @@
+{
+  "name": "ydown-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Companion Server for YDown Chrome Extension (yt-dlp + ffmpeg)",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "setup": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/setup-bins.ps1"
+  }
+}

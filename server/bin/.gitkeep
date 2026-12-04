@@ -1,0 +1,2 @@
+# Media engine binaries (yt-dlp.exe, ffmpeg.exe, ffprobe.exe) are installed here via:
+#   cd server && npm run setup
